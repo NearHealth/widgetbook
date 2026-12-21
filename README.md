@@ -11,7 +11,7 @@ https://nearhealth.github.io/widgetbook/
 The source of truth is the `flutter_app` package in the `main_app` repo:
 
 ```text
-/Users/davecaos/repos/flutter-examples/main_app/flutter_app
+/Users/davecaos/repos/nearhealth/main_app/flutter_app
 ```
 
 ## Publish
